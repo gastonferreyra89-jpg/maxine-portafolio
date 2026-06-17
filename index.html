@@ -3,52 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio - Maxine Stochyk</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Maxine Stochyk | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-    <div class="portfolio">
-        <div class="header">
-            <h1>Portafolio Personal</h1>
-        </div>
+<header class="hero">
 
-        <div class="content">
+    <div class="overlay"></div>
 
-            <div class="photo-section">
-                <div class="photo-placeholder" id="photoContainer">
-                    <span>Agregar Foto</span>
-                </div>
+    <div class="hero-content">
 
-                <input type="file" id="photoInput" accept="image/*">
+        <div class="photo-container">
+            <div class="photo-placeholder" id="photoContainer">
+                <i class="fa-solid fa-camera"></i>
+                <p>Agregar Foto</p>
             </div>
 
-            <div class="info-section">
-                <div class="info-card">
-                    <h2>Información Personal</h2>
-
-                    <p><strong>Nombre:</strong> Maxine Stochyk</p>
-                    <p><strong>Edad:</strong> 18 años</p>
-                    <p><strong>Hobbies:</strong> Dibujar y escuchar música</p>
-                    <p><strong>Mascotas:</strong> 2 gatos y 1 perro</p>
-                    <p><strong>Estudios:</strong> Escuela Roberto Arlt</p>
-                </div>
-
-                <div class="description">
-                    <h3>Sobre mí</h3>
-                    <p>
-                        Hola, mi nombre es Maxine Stochyk, tengo 18 años.
-                        Tengo 3 mascotas: 2 gatos y un perro.
-                        Me gusta dibujar y escuchar música, sobre todo K-pop
-                        y algunos artistas en inglés como Dominic Fike y Joji.
-                    </p>
-                </div>
-            </div>
-
+            <input type="file" id="photoInput" accept="image/*">
         </div>
+
+        <div class="hero-text">
+            <h1>Maxine Stochyk</h1>
+            <p class="subtitle">
+                Arte • Música • Creatividad
+            </p>
+
+            <span class="badge">18 años</span>
+        </div>
+
     </div>
 
-    <script src="script.js"></script>
+</header>
+
+<section class="about">
+
+    <h2>Sobre mí</h2>
+
+    <p>
+        Hola, mi nombre es Maxine Stochyk y tengo 18 años.
+        Me apasiona el dibujo y la música. Disfruto especialmente
+        del K-pop y de artistas internacionales como Dominic Fike
+        y Joji. También comparto mi vida con mis tres mascotas:
+        dos gatos y un perro.
+    </p>
+
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <i class="fa-solid fa-palette"></i>
+        <h3>Hobbies</h3>
+        <p>Dibujar y escuchar música.</p>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-paw"></i>
+        <h3>Mascotas</h3>
+        <p>2 gatos y 1 perro.</p>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h3>Estudios</h3>
+        <p>Escuela Roberto Arlt.</p>
+    </div>
+
+</section>
+
+<section class="interests">
+
+    <h2>Intereses</h2>
+
+    <div class="interest-grid">
+
+        <div class="interest">
+            <i class="fa-solid fa-pencil"></i>
+            <span>Ilustración</span>
+        </div>
+
+        <div class="interest">
+            <i class="fa-solid fa-headphones"></i>
+            <span>K-Pop</span>
+        </div>
+
+        <div class="interest">
+            <i class="fa-solid fa-music"></i>
+            <span>Dominic Fike</span>
+        </div>
+
+        <div class="interest">
+            <i class="fa-solid fa-compact-disc"></i>
+            <span>Joji</span>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Portfolio Personal © 2026 - Maxine Stochyk</p>
+</footer>
+
+<script src="index.js"></script>
 
 </body>
 </html>
