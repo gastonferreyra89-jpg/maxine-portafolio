@@ -1,0 +1,121 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#f3e7ff,#d9f3ff);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.portfolio{
+    background:white;
+    width:900px;
+    max-width:100%;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.header{
+    background:#8a63ff;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.header h1{
+    font-size:2.2rem;
+}
+
+.content{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:30px;
+}
+
+.photo-section{
+    flex:1;
+    min-width:250px;
+    text-align:center;
+}
+
+.photo-placeholder{
+    width:250px;
+    height:250px;
+    margin:auto;
+    border:3px dashed #8a63ff;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f8f8f8;
+    color:#777;
+    overflow:hidden;
+}
+
+.photo-placeholder img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.photo-section input{
+    margin-top:15px;
+}
+
+.info-section{
+    flex:2;
+    min-width:280px;
+}
+
+.info-card{
+    background:#f6f6ff;
+    padding:20px;
+    border-radius:15px;
+}
+
+.info-card h2{
+    color:#6a42e8;
+    margin-bottom:15px;
+}
+
+.info-card p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+.description{
+    margin-top:20px;
+    background:#eef8ff;
+    padding:20px;
+    border-radius:15px;
+}
+
+.description h3{
+    color:#0077cc;
+    margin-bottom:10px;
+}
+
+.description p{
+    line-height:1.6;
+}
+
+@media(max-width:768px){
+
+    .content{
+        flex-direction:column;
+    }
+
+    .photo-placeholder{
+        width:220px;
+        height:220px;
+    }
+}
